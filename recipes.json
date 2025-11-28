@@ -1,0 +1,1879 @@
+[
+    {
+        "name": "Mutton Chukka",
+        "category": "Non-Veg",
+        "ingredients": [
+            "mutton",
+            "onion",
+            "tomato",
+            "garlic",
+            "ginger",
+            "spices",
+            "oil",
+            "salt"
+        ],
+        "time": "40 minutes",
+        "difficulty": "Medium",
+        "calories": 620,
+        "instructions": [
+            "Gather all the necessary ingredients for Mutton Chukka, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Mutton Chukka and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Mutton Chukka simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Kothu Parotta",
+        "category": "Street Food",
+        "ingredients": [
+            "parotta",
+            "egg",
+            "salna",
+            "onion",
+            "tomato",
+            "spices",
+            "oil"
+        ],
+        "time": "20 minutes",
+        "difficulty": "Medium",
+        "calories": 450,
+        "instructions": [
+            "Gather all the necessary ingredients for Kothu Parotta, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Kothu Parotta and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Kothu Parotta simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Kuzhi Paniyaram",
+        "category": "Snack",
+        "ingredients": [
+            "idli batter",
+            "onion",
+            "chilli",
+            "oil",
+            "mustard",
+            "curry leaves"
+        ],
+        "time": "15 minutes",
+        "difficulty": "Easy",
+        "calories": 160,
+        "instructions": [
+            "Gather all the necessary ingredients for Kuzhi Paniyaram, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Kuzhi Paniyaram and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Kuzhi Paniyaram simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Ragi Kali",
+        "category": "Healthy",
+        "ingredients": [
+            "ragi flour",
+            "water",
+            "salt",
+            "buttermilk"
+        ],
+        "time": "10 minutes",
+        "difficulty": "Easy",
+        "calories": 130,
+        "instructions": [
+            "Gather all the necessary ingredients for Ragi Kali, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Ragi Kali and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Ragi Kali simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Vatha Kuzhambu",
+        "category": "Lunch",
+        "ingredients": [
+            "tamarind",
+            "onion",
+            "garlic",
+            "spices",
+            "oil"
+        ],
+        "time": "25 minutes",
+        "difficulty": "Medium",
+        "calories": 180,
+        "instructions": [
+            "Gather all the necessary ingredients for Vatha Kuzhambu, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Vatha Kuzhambu and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Vatha Kuzhambu simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Ennai Kathirikai",
+        "category": "Veg",
+        "ingredients": [
+            "brinjal",
+            "tamarind",
+            "spices",
+            "oil"
+        ],
+        "time": "30 minutes",
+        "difficulty": "Medium",
+        "calories": 210,
+        "instructions": [
+            "Gather all the necessary ingredients for Ennai Kathirikai, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Ennai Kathirikai and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Ennai Kathirikai simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Sambar Vada",
+        "category": "Breakfast",
+        "ingredients": [
+            "urad dal",
+            "spices",
+            "oil",
+            "sambar"
+        ],
+        "time": "30 minutes",
+        "difficulty": "Medium",
+        "calories": 290,
+        "instructions": [
+            "Gather all the necessary ingredients for Sambar Vada, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Sambar Vada and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Sambar Vada simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Idli",
+        "category": "Breakfast",
+        "ingredients": [
+            "rice",
+            "urad dal",
+            "fenugreek",
+            "salt"
+        ],
+        "time": "12 minutes",
+        "difficulty": "Easy",
+        "calories": 60,
+        "instructions": [
+            "Gather all the necessary ingredients for Idli, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Idli and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Idli simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Dosa",
+        "category": "Breakfast",
+        "ingredients": [
+            "rice",
+            "urad dal",
+            "salt",
+            "oil"
+        ],
+        "time": "10 minutes",
+        "difficulty": "Easy",
+        "calories": 120,
+        "instructions": [
+            "Gather all the necessary ingredients for Dosa, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Dosa and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Dosa simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Medu Vada",
+        "category": "Snack",
+        "ingredients": [
+            "urad dal",
+            "salt",
+            "pepper",
+            "oil"
+        ],
+        "time": "20 minutes",
+        "difficulty": "Medium",
+        "calories": 300,
+        "instructions": [
+            "Gather all the necessary ingredients for Medu Vada, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Medu Vada and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Medu Vada simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Sambar",
+        "category": "Lunch",
+        "ingredients": [
+            "toor dal",
+            "tamarind",
+            "vegetables",
+            "sambar powder"
+        ],
+        "time": "25 minutes",
+        "difficulty": "Easy",
+        "calories": 150,
+        "instructions": [
+            "Gather all the necessary ingredients for Sambar, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Sambar and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Sambar simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Rasam",
+        "category": "Lunch",
+        "ingredients": [
+            "tamarind",
+            "tomato",
+            "rasam powder",
+            "garlic"
+        ],
+        "time": "10 minutes",
+        "difficulty": "Easy",
+        "calories": 70,
+        "instructions": [
+            "Gather all the necessary ingredients for Rasam, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Rasam and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Rasam simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Curd Rice",
+        "category": "Lunch",
+        "ingredients": [
+            "rice",
+            "curd",
+            "milk",
+            "salt"
+        ],
+        "time": "5 minutes",
+        "difficulty": "Easy",
+        "calories": 200,
+        "instructions": [
+            "Gather all the necessary ingredients for Curd Rice, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Curd Rice and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Curd Rice simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Pongal",
+        "category": "Breakfast",
+        "ingredients": [
+            "raw rice",
+            "moong dal",
+            "pepper",
+            "ghee",
+            "cumin"
+        ],
+        "time": "20 minutes",
+        "difficulty": "Easy",
+        "calories": 320,
+        "instructions": [
+            "Gather all the necessary ingredients for Pongal, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Pongal and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Pongal simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Upma",
+        "category": "Breakfast",
+        "ingredients": [
+            "rava",
+            "onion",
+            "chilli",
+            "salt",
+            "oil"
+        ],
+        "time": "10 minutes",
+        "difficulty": "Easy",
+        "calories": 250,
+        "instructions": [
+            "Gather all the necessary ingredients for Upma, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Upma and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Upma simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Puli Sadam",
+        "category": "Lunch",
+        "ingredients": [
+            "rice",
+            "tamarind",
+            "spices",
+            "oil"
+        ],
+        "time": "15 minutes",
+        "difficulty": "Easy",
+        "calories": 280,
+        "instructions": [
+            "Gather all the necessary ingredients for Puli Sadam, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Puli Sadam and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Puli Sadam simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Lemon Rice",
+        "category": "Lunch",
+        "ingredients": [
+            "rice",
+            "lemon",
+            "turmeric",
+            "peanuts"
+        ],
+        "time": "10 minutes",
+        "difficulty": "Easy",
+        "calories": 250,
+        "instructions": [
+            "Gather all the necessary ingredients for Lemon Rice, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Lemon Rice and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Lemon Rice simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Thayir Sadam",
+        "category": "Lunch",
+        "ingredients": [
+            "rice",
+            "curd",
+            "milk",
+            "ginger",
+            "curry leaves"
+        ],
+        "time": "7 minutes",
+        "difficulty": "Easy",
+        "calories": 220,
+        "instructions": [
+            "Gather all the necessary ingredients for Thayir Sadam, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Thayir Sadam and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Thayir Sadam simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Kootu",
+        "category": "Lunch",
+        "ingredients": [
+            "dal",
+            "vegetables",
+            "coconut",
+            "jeera"
+        ],
+        "time": "18 minutes",
+        "difficulty": "Easy",
+        "calories": 180,
+        "instructions": [
+            "Gather all the necessary ingredients for Kootu, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Kootu and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Kootu simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Aviyal",
+        "category": "Lunch",
+        "ingredients": [
+            "mixed vegetables",
+            "curd",
+            "coconut",
+            "curry leaves"
+        ],
+        "time": "20 minutes",
+        "difficulty": "Medium",
+        "calories": 200,
+        "instructions": [
+            "Gather all the necessary ingredients for Aviyal, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Aviyal and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Aviyal simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Poriyal",
+        "category": "Lunch",
+        "ingredients": [
+            "vegetable",
+            "coconut",
+            "mustard"
+        ],
+        "time": "10 minutes",
+        "difficulty": "Easy",
+        "calories": 120,
+        "instructions": [
+            "Gather all the necessary ingredients for Poriyal, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Poriyal and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Poriyal simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Kara Kuzhambu",
+        "category": "Lunch",
+        "ingredients": [
+            "tamarind",
+            "brinjal",
+            "drumstick",
+            "masala"
+        ],
+        "time": "22 minutes",
+        "difficulty": "Medium",
+        "calories": 160,
+        "instructions": [
+            "Gather all the necessary ingredients for Kara Kuzhambu, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Kara Kuzhambu and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Kara Kuzhambu simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Vatha Kuzhambu",
+        "category": "Lunch",
+        "ingredients": [
+            "tamarind",
+            "manathakkali",
+            "sambar powder"
+        ],
+        "time": "20 minutes",
+        "difficulty": "Medium",
+        "calories": 150,
+        "instructions": [
+            "Gather all the necessary ingredients for Vatha Kuzhambu, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Vatha Kuzhambu and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Vatha Kuzhambu simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Kootanchoru",
+        "category": "Lunch",
+        "ingredients": [
+            "rice",
+            "dal",
+            "greens",
+            "vegetables"
+        ],
+        "time": "30 minutes",
+        "difficulty": "Medium",
+        "calories": 350,
+        "instructions": [
+            "Gather all the necessary ingredients for Kootanchoru, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Kootanchoru and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Kootanchoru simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Murungakkai Sambar",
+        "category": "Lunch",
+        "ingredients": [
+            "drumstick",
+            "dal",
+            "sambar masala"
+        ],
+        "time": "20 minutes",
+        "difficulty": "Easy",
+        "calories": 170,
+        "instructions": [
+            "Gather all the necessary ingredients for Murungakkai Sambar, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Murungakkai Sambar and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Murungakkai Sambar simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Jeera Rasam",
+        "category": "Lunch",
+        "ingredients": [
+            "jeera",
+            "pepper",
+            "tamarind",
+            "garlic"
+        ],
+        "time": "8 minutes",
+        "difficulty": "Easy",
+        "calories": 60,
+        "instructions": [
+            "Gather all the necessary ingredients for Jeera Rasam, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Jeera Rasam and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Jeera Rasam simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Milagu Kuzhambu",
+        "category": "Lunch",
+        "ingredients": [
+            "pepper",
+            "garlic",
+            "tamarind"
+        ],
+        "time": "15 minutes",
+        "difficulty": "Easy",
+        "calories": 90,
+        "instructions": [
+            "Gather all the necessary ingredients for Milagu Kuzhambu, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Milagu Kuzhambu and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Milagu Kuzhambu simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Karuvadu Kuzhambu",
+        "category": "Seafood",
+        "ingredients": [
+            "dry fish",
+            "tamarind",
+            "onion",
+            "tomato",
+            "spices",
+            "oil"
+        ],
+        "time": "35 minutes",
+        "difficulty": "Medium",
+        "calories": 310,
+        "instructions": [
+            "Gather all the necessary ingredients for Karuvadu Kuzhambu, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Karuvadu Kuzhambu and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Karuvadu Kuzhambu simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Murungakkai Sambar",
+        "category": "Lunch",
+        "ingredients": [
+            "drumstick",
+            "dal",
+            "tamarind",
+            "spices"
+        ],
+        "time": "25 minutes",
+        "difficulty": "Easy",
+        "calories": 190,
+        "instructions": [
+            "Gather all the necessary ingredients for Murungakkai Sambar, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Murungakkai Sambar and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Murungakkai Sambar simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Thayir Sadam",
+        "category": "Lunch",
+        "ingredients": [
+            "curd",
+            "rice",
+            "salt",
+            "milk",
+            "seasoning"
+        ],
+        "time": "10 minutes",
+        "difficulty": "Easy",
+        "calories": 250,
+        "instructions": [
+            "Gather all the necessary ingredients for Thayir Sadam, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Thayir Sadam and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Thayir Sadam simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Kambu Koozh",
+        "category": "Healthy",
+        "ingredients": [
+            "kambu",
+            "water",
+            "salt",
+            "buttermilk"
+        ],
+        "time": "15 minutes",
+        "difficulty": "Easy",
+        "calories": 120,
+        "instructions": [
+            "Gather all the necessary ingredients for Kambu Koozh, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Kambu Koozh and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Kambu Koozh simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Chettinad Pepper Chicken",
+        "category": "Non-Veg",
+        "ingredients": [
+            "chicken",
+            "pepper",
+            "onion",
+            "garlic",
+            "spices",
+            "oil"
+        ],
+        "time": "30 minutes",
+        "difficulty": "Medium",
+        "calories": 480,
+        "instructions": [
+            "Gather all the necessary ingredients for Chettinad Pepper Chicken, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Chettinad Pepper Chicken and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Chettinad Pepper Chicken simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Vendakkai Poriyal",
+        "category": "Veg",
+        "ingredients": [
+            "ladies finger",
+            "onion",
+            "spices",
+            "oil"
+        ],
+        "time": "12 minutes",
+        "difficulty": "Easy",
+        "calories": 110,
+        "instructions": [
+            "Gather all the necessary ingredients for Vendakkai Poriyal, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Vendakkai Poriyal and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Vendakkai Poriyal simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Aloo Podimas",
+        "category": "Veg",
+        "ingredients": [
+            "potato",
+            "coconut",
+            "mustard",
+            "curry leaves",
+            "spices"
+        ],
+        "time": "15 minutes",
+        "difficulty": "Easy",
+        "calories": 200,
+        "instructions": [
+            "Gather all the necessary ingredients for Aloo Podimas, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Aloo Podimas and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Aloo Podimas simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Sundal",
+        "category": "Snack",
+        "ingredients": [
+            "white chana",
+            "coconut",
+            "mustard",
+            "green chilli",
+            "salt"
+        ],
+        "time": "18 minutes",
+        "difficulty": "Easy",
+        "calories": 160,
+        "instructions": [
+            "Gather all the necessary ingredients for Sundal, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Sundal and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Sundal simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Tomato Rasam",
+        "category": "Lunch",
+        "ingredients": [
+            "tomato",
+            "tamarind",
+            "spices",
+            "garlic"
+        ],
+        "time": "12 minutes",
+        "difficulty": "Easy",
+        "calories": 70,
+        "instructions": [
+            "Gather all the necessary ingredients for Tomato Rasam, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Tomato Rasam and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Tomato Rasam simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Mushroom Chettinad",
+        "category": "Veg",
+        "ingredients": [
+            "mushroom",
+            "onion",
+            "tomato",
+            "spices"
+        ],
+        "time": "25 minutes",
+        "difficulty": "Medium",
+        "calories": 260,
+        "instructions": [
+            "Gather all the necessary ingredients for Mushroom Chettinad, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Mushroom Chettinad and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Mushroom Chettinad simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Paruppu Payasam",
+        "category": "Dessert",
+        "ingredients": [
+            "dal",
+            "jaggery",
+            "milk",
+            "cardamom"
+        ],
+        "time": "20 minutes",
+        "difficulty": "Easy",
+        "calories": 300,
+        "instructions": [
+            "Gather all the necessary ingredients for Paruppu Payasam, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Paruppu Payasam and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Paruppu Payasam simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Mutton Biryani Tamil Style",
+        "category": "Non-Veg",
+        "ingredients": [
+            "mutton",
+            "rice",
+            "spices",
+            "onion",
+            "tomato"
+        ],
+        "time": "45 minutes",
+        "difficulty": "Hard",
+        "calories": 790,
+        "instructions": [
+            "Gather all the necessary ingredients for Mutton Biryani Tamil Style, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Mutton Biryani Tamil Style and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Mutton Biryani Tamil Style simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Wheat Halwa",
+        "category": "Dessert",
+        "ingredients": [
+            "wheat",
+            "sugar",
+            "ghee",
+            "cardamom"
+        ],
+        "time": "35 minutes",
+        "difficulty": "Medium",
+        "calories": 450,
+        "instructions": [
+            "Gather all the necessary ingredients for Wheat Halwa, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Wheat Halwa and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Wheat Halwa simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Medhu Vadai",
+        "category": "Breakfast",
+        "ingredients": [
+            "urad dal",
+            "pepper",
+            "curry leaves",
+            "oil"
+        ],
+        "time": "25 minutes",
+        "difficulty": "Medium",
+        "calories": 260,
+        "instructions": [
+            "Gather all the necessary ingredients for Medhu Vadai, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Medhu Vadai and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Medhu Vadai simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Masala Poori",
+        "category": "Breakfast",
+        "ingredients": [
+            "wheat flour",
+            "spices",
+            "oil"
+        ],
+        "time": "20 minutes",
+        "difficulty": "Easy",
+        "calories": 310,
+        "instructions": [
+            "Gather all the necessary ingredients for Masala Poori, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Masala Poori and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Masala Poori simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Kadala Curry",
+        "category": "Veg",
+        "ingredients": [
+            "black chana",
+            "onion",
+            "tomato",
+            "spices"
+        ],
+        "time": "30 minutes",
+        "difficulty": "Medium",
+        "calories": 260,
+        "instructions": [
+            "Gather all the necessary ingredients for Kadala Curry, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Kadala Curry and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Kadala Curry simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Nethili Fry",
+        "category": "Seafood",
+        "ingredients": [
+            "anchovies",
+            "spices",
+            "oil"
+        ],
+        "time": "15 minutes",
+        "difficulty": "Easy",
+        "calories": 310,
+        "instructions": [
+            "Gather all the necessary ingredients for Nethili Fry, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Nethili Fry and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Nethili Fry simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Karuveppilai Sadam",
+        "category": "Lunch",
+        "ingredients": [
+            "rice",
+            "curry leaves",
+            "spices",
+            "oil"
+        ],
+        "time": "18 minutes",
+        "difficulty": "Easy",
+        "calories": 220,
+        "instructions": [
+            "Gather all the necessary ingredients for Karuveppilai Sadam, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Karuveppilai Sadam and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Karuveppilai Sadam simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Puli Upma",
+        "category": "Breakfast",
+        "ingredients": [
+            "rice flour",
+            "tamarind",
+            "spices",
+            "oil"
+        ],
+        "time": "18 minutes",
+        "difficulty": "Medium",
+        "calories": 200,
+        "instructions": [
+            "Gather all the necessary ingredients for Puli Upma, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Puli Upma and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Puli Upma simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Tamil Style Veg Fried Rice",
+        "category": "Tamil Fusion",
+        "ingredients": [
+            "rice",
+            "carrot",
+            "beans",
+            "capsicum",
+            "pepper",
+            "soy sauce",
+            "curry leaves",
+            "oil",
+            "salt"
+        ],
+        "time": "20 minutes",
+        "difficulty": "Easy",
+        "calories": 330,
+        "instructions": [
+            "Gather all the necessary ingredients for Tamil Style Veg Fried Rice, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Tamil Style Veg Fried Rice and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Tamil Style Veg Fried Rice simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Chettinad Spicy Pizza",
+        "category": "Tamil Fusion",
+        "ingredients": [
+            "pizza base",
+            "onion",
+            "tomato",
+            "capsicum",
+            "paneer",
+            "chettinad masala",
+            "cheese",
+            "oil",
+            "salt"
+        ],
+        "time": "25 minutes",
+        "difficulty": "Medium",
+        "calories": 650,
+        "instructions": [
+            "Gather all the necessary ingredients for Chettinad Spicy Pizza, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Chettinad Spicy Pizza and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Chettinad Spicy Pizza simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Idli Manchurian",
+        "category": "Tamil Fusion",
+        "ingredients": [
+            "idli",
+            "soy sauce",
+            "onion",
+            "capsicum",
+            "garlic",
+            "oil",
+            "spices"
+        ],
+        "time": "20 minutes",
+        "difficulty": "Easy",
+        "calories": 280,
+        "instructions": [
+            "Gather all the necessary ingredients for Idli Manchurian, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Idli Manchurian and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Idli Manchurian simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Podi Pasta",
+        "category": "Tamil Fusion",
+        "ingredients": [
+            "pasta",
+            "podi",
+            "ghee",
+            "salt"
+        ],
+        "time": "15 minutes",
+        "difficulty": "Easy",
+        "calories": 390,
+        "instructions": [
+            "Gather all the necessary ingredients for Podi Pasta, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Podi Pasta and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Podi Pasta simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Parotta Sandwich",
+        "category": "Street Food",
+        "ingredients": [
+            "parotta",
+            "egg",
+            "onion",
+            "tomato",
+            "spices"
+        ],
+        "time": "15 minutes",
+        "difficulty": "Medium",
+        "calories": 450,
+        "instructions": [
+            "Gather all the necessary ingredients for Parotta Sandwich, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Parotta Sandwich and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Parotta Sandwich simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Millet Dosa",
+        "category": "Healthy",
+        "ingredients": [
+            "millet",
+            "urad dal",
+            "salt"
+        ],
+        "time": "20 minutes",
+        "difficulty": "Medium",
+        "calories": 190,
+        "instructions": [
+            "Gather all the necessary ingredients for Millet Dosa, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Millet Dosa and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Millet Dosa simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Paneer 65",
+        "category": "Snack",
+        "ingredients": [
+            "paneer",
+            "curd",
+            "spices",
+            "oil"
+        ],
+        "time": "18 minutes",
+        "difficulty": "Easy",
+        "calories": 310,
+        "instructions": [
+            "Gather all the necessary ingredients for Paneer 65, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Paneer 65 and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Paneer 65 simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Chicken 65 Biryani",
+        "category": "Fusion Biryani",
+        "ingredients": [
+            "chicken 65",
+            "rice",
+            "onion",
+            "spices"
+        ],
+        "time": "40 minutes",
+        "difficulty": "Medium",
+        "calories": 820,
+        "instructions": [
+            "Gather all the necessary ingredients for Chicken 65 Biryani, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Chicken 65 Biryani and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Chicken 65 Biryani simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Masala Sevai",
+        "category": "Breakfast",
+        "ingredients": [
+            "idiyappam",
+            "onion",
+            "tomato",
+            "spices"
+        ],
+        "time": "15 minutes",
+        "difficulty": "Easy",
+        "calories": 240,
+        "instructions": [
+            "Gather all the necessary ingredients for Masala Sevai, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Masala Sevai and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Masala Sevai simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Vegetable Uthappam",
+        "category": "Breakfast",
+        "ingredients": [
+            "idli batter",
+            "onion",
+            "tomato",
+            "chilli"
+        ],
+        "time": "10 minutes",
+        "difficulty": "Easy",
+        "calories": 160,
+        "instructions": [
+            "Gather all the necessary ingredients for Vegetable Uthappam, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Vegetable Uthappam and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Vegetable Uthappam simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Kothamalli Sadam",
+        "category": "Lunch",
+        "ingredients": [
+            "rice",
+            "coriander",
+            "spices",
+            "oil"
+        ],
+        "time": "15 minutes",
+        "difficulty": "Easy",
+        "calories": 220,
+        "instructions": [
+            "Gather all the necessary ingredients for Kothamalli Sadam, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Kothamalli Sadam and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Kothamalli Sadam simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Muttai Kuzhambu",
+        "category": "Non-Veg",
+        "ingredients": [
+            "egg",
+            "onion",
+            "tomato",
+            "spices"
+        ],
+        "time": "25 minutes",
+        "difficulty": "Easy",
+        "calories": 290,
+        "instructions": [
+            "Gather all the necessary ingredients for Muttai Kuzhambu, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Muttai Kuzhambu and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Muttai Kuzhambu simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Kalakki",
+        "category": "Street Food",
+        "ingredients": [
+            "egg",
+            "pepper",
+            "onion",
+            "chilli"
+        ],
+        "time": "5 minutes",
+        "difficulty": "Easy",
+        "calories": 180,
+        "instructions": [
+            "Gather all the necessary ingredients for Kalakki, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Kalakki and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Kalakki simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Beetroot Poriyal",
+        "category": "Veg",
+        "ingredients": [
+            "beetroot",
+            "coconut",
+            "mustard",
+            "curry leaves"
+        ],
+        "time": "12 minutes",
+        "difficulty": "Easy",
+        "calories": 120,
+        "instructions": [
+            "Gather all the necessary ingredients for Beetroot Poriyal, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Beetroot Poriyal and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Beetroot Poriyal simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Chilli Parotta",
+        "category": "Street Food",
+        "ingredients": [
+            "parotta",
+            "capsicum",
+            "onion",
+            "soy sauce",
+            "spices"
+        ],
+        "time": "20 minutes",
+        "difficulty": "Medium",
+        "calories": 410,
+        "instructions": [
+            "Gather all the necessary ingredients for Chilli Parotta, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Chilli Parotta and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Chilli Parotta simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Paneer Dosai",
+        "category": "Fusion",
+        "ingredients": [
+            "dosa batter",
+            "paneer",
+            "onion",
+            "spices"
+        ],
+        "time": "15 minutes",
+        "difficulty": "Easy",
+        "calories": 320,
+        "instructions": [
+            "Gather all the necessary ingredients for Paneer Dosai, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Paneer Dosai and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Paneer Dosai simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Tomato Sevai",
+        "category": "Breakfast",
+        "ingredients": [
+            "sevai",
+            "tomato",
+            "onion",
+            "spices"
+        ],
+        "time": "10 minutes",
+        "difficulty": "Easy",
+        "calories": 200,
+        "instructions": [
+            "Gather all the necessary ingredients for Tomato Sevai, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Tomato Sevai and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Tomato Sevai simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Kaara Paniyaram",
+        "category": "Snack",
+        "ingredients": [
+            "idli batter",
+            "onion",
+            "chilli",
+            "spices"
+        ],
+        "time": "12 minutes",
+        "difficulty": "Easy",
+        "calories": 180,
+        "instructions": [
+            "Gather all the necessary ingredients for Kaara Paniyaram, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Kaara Paniyaram and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Kaara Paniyaram simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Egg Kothu Idiyappam",
+        "category": "Street Food",
+        "ingredients": [
+            "idiyappam",
+            "egg",
+            "onion",
+            "soy sauce"
+        ],
+        "time": "12 minutes",
+        "difficulty": "Easy",
+        "calories": 260,
+        "instructions": [
+            "Gather all the necessary ingredients for Egg Kothu Idiyappam, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Egg Kothu Idiyappam and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Egg Kothu Idiyappam simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Mushroom 65",
+        "category": "Snack",
+        "ingredients": [
+            "mushroom",
+            "flour",
+            "spices",
+            "oil"
+        ],
+        "time": "15 minutes",
+        "difficulty": "Easy",
+        "calories": 270,
+        "instructions": [
+            "Gather all the necessary ingredients for Mushroom 65, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Mushroom 65 and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Mushroom 65 simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Karuveppilai Chicken",
+        "category": "Non-Veg",
+        "ingredients": [
+            "chicken",
+            "curry leaves",
+            "spices",
+            "onion"
+        ],
+        "time": "30 minutes",
+        "difficulty": "Medium",
+        "calories": 470,
+        "instructions": [
+            "Gather all the necessary ingredients for Karuveppilai Chicken, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Karuveppilai Chicken and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Karuveppilai Chicken simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Ghee Pongal",
+        "category": "Breakfast",
+        "ingredients": [
+            "rice",
+            "dal",
+            "ghee",
+            "pepper",
+            "ginger"
+        ],
+        "time": "20 minutes",
+        "difficulty": "Easy",
+        "calories": 320,
+        "instructions": [
+            "Gather all the necessary ingredients for Ghee Pongal, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Ghee Pongal and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Ghee Pongal simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Tandoori Pasta",
+        "category": "Fusion",
+        "ingredients": [
+            "pasta",
+            "tandoori masala",
+            "cream",
+            "onion",
+            "capsicum",
+            "salt"
+        ],
+        "time": "25 minutes",
+        "difficulty": "Medium",
+        "calories": 520,
+        "instructions": [
+            "Gather all the necessary ingredients for Tandoori Pasta, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Tandoori Pasta and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Tandoori Pasta simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Sambar Pasta",
+        "category": "Fusion",
+        "ingredients": [
+            "pasta",
+            "sambar",
+            "ghee",
+            "mustard",
+            "curry leaves"
+        ],
+        "time": "20 minutes",
+        "difficulty": "Easy",
+        "calories": 400,
+        "instructions": [
+            "Gather all the necessary ingredients for Sambar Pasta, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Sambar Pasta and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Sambar Pasta simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Idli Noodles",
+        "category": "Fusion",
+        "ingredients": [
+            "idli",
+            "noodles masala",
+            "oil",
+            "onion",
+            "capsicum"
+        ],
+        "time": "15 minutes",
+        "difficulty": "Easy",
+        "calories": 350,
+        "instructions": [
+            "Gather all the necessary ingredients for Idli Noodles, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Idli Noodles and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Idli Noodles simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Chili Parotta Wrap",
+        "category": "Fusion",
+        "ingredients": [
+            "parotta",
+            "capsicum",
+            "onion",
+            "chili sauce"
+        ],
+        "time": "12 minutes",
+        "difficulty": "Easy",
+        "calories": 450,
+        "instructions": [
+            "Gather all the necessary ingredients for Chili Parotta Wrap, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Chili Parotta Wrap and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Chili Parotta Wrap simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Curd Rice Balls",
+        "category": "Snack",
+        "ingredients": [
+            "curd rice",
+            "bread crumbs",
+            "salt"
+        ],
+        "time": "10 minutes",
+        "difficulty": "Easy",
+        "calories": 200,
+        "instructions": [
+            "Gather all the necessary ingredients for Curd Rice Balls, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Curd Rice Balls and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Curd Rice Balls simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Masala Sweet Corn Sundal",
+        "category": "Snack",
+        "ingredients": [
+            "sweet corn",
+            "coconut",
+            "chili",
+            "salt"
+        ],
+        "time": "10 minutes",
+        "difficulty": "Easy",
+        "calories": 180,
+        "instructions": [
+            "Gather all the necessary ingredients for Masala Sweet Corn Sundal, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Masala Sweet Corn Sundal and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Masala Sweet Corn Sundal simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Garlic Kuzhi Paniyaram",
+        "category": "South Indian",
+        "ingredients": [
+            "idli batter",
+            "garlic",
+            "oil",
+            "salt"
+        ],
+        "time": "15 minutes",
+        "difficulty": "Easy",
+        "calories": 260,
+        "instructions": [
+            "Gather all the necessary ingredients for Garlic Kuzhi Paniyaram, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Garlic Kuzhi Paniyaram and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Garlic Kuzhi Paniyaram simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Pepper Curd Semiya",
+        "category": "Breakfast",
+        "ingredients": [
+            "semiya",
+            "curd",
+            "pepper",
+            "salt"
+        ],
+        "time": "10 minutes",
+        "difficulty": "Easy",
+        "calories": 210,
+        "instructions": [
+            "Gather all the necessary ingredients for Pepper Curd Semiya, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Pepper Curd Semiya and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Pepper Curd Semiya simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Tomato Rasam Rice Bowl",
+        "category": "South Indian",
+        "ingredients": [
+            "rice",
+            "rasam",
+            "ghee",
+            "pepper"
+        ],
+        "time": "8 minutes",
+        "difficulty": "Easy",
+        "calories": 320,
+        "instructions": [
+            "Gather all the necessary ingredients for Tomato Rasam Rice Bowl, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Tomato Rasam Rice Bowl and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Tomato Rasam Rice Bowl simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Lemon Pepper Chicken Fry",
+        "category": "Non-Veg",
+        "ingredients": [
+            "chicken",
+            "lemon",
+            "pepper",
+            "salt",
+            "oil"
+        ],
+        "time": "20 minutes",
+        "difficulty": "Easy",
+        "calories": 480,
+        "instructions": [
+            "Gather all the necessary ingredients for Lemon Pepper Chicken Fry, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Lemon Pepper Chicken Fry and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Lemon Pepper Chicken Fry simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Butter Garlic Mushroom Fry",
+        "category": "Veg",
+        "ingredients": [
+            "mushroom",
+            "butter",
+            "garlic",
+            "salt"
+        ],
+        "time": "12 minutes",
+        "difficulty": "Easy",
+        "calories": 190,
+        "instructions": [
+            "Gather all the necessary ingredients for Butter Garlic Mushroom Fry, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Butter Garlic Mushroom Fry and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Butter Garlic Mushroom Fry simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Paneer Chops",
+        "category": "Snack",
+        "ingredients": [
+            "paneer",
+            "bread crumbs",
+            "spices"
+        ],
+        "time": "15 minutes",
+        "difficulty": "Medium",
+        "calories": 340,
+        "instructions": [
+            "Gather all the necessary ingredients for Paneer Chops, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Paneer Chops and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Paneer Chops simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Chili Egg Stir Fry",
+        "category": "Egg",
+        "ingredients": [
+            "egg",
+            "capsicum",
+            "soy sauce",
+            "chili"
+        ],
+        "time": "10 minutes",
+        "difficulty": "Easy",
+        "calories": 230,
+        "instructions": [
+            "Gather all the necessary ingredients for Chili Egg Stir Fry, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Chili Egg Stir Fry and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Chili Egg Stir Fry simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Pepper Sevai",
+        "category": "Breakfast",
+        "ingredients": [
+            "idiyappam",
+            "pepper",
+            "ghee",
+            "salt"
+        ],
+        "time": "7 minutes",
+        "difficulty": "Easy",
+        "calories": 160,
+        "instructions": [
+            "Gather all the necessary ingredients for Pepper Sevai, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Pepper Sevai and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Pepper Sevai simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Veg Kaima Idli",
+        "category": "South Indian",
+        "ingredients": [
+            "idli",
+            "vegetables",
+            "spices"
+        ],
+        "time": "15 minutes",
+        "difficulty": "Easy",
+        "calories": 300,
+        "instructions": [
+            "Gather all the necessary ingredients for Veg Kaima Idli, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Veg Kaima Idli and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Veg Kaima Idli simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Green Peas Thattai",
+        "category": "Snack",
+        "ingredients": [
+            "peas",
+            "rice flour",
+            "spices"
+        ],
+        "time": "30 minutes",
+        "difficulty": "Medium",
+        "calories": 250,
+        "instructions": [
+            "Gather all the necessary ingredients for Green Peas Thattai, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Green Peas Thattai and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Green Peas Thattai simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Mint Lemon Rasam",
+        "category": "South Indian",
+        "ingredients": [
+            "mint",
+            "lemon",
+            "tomato",
+            "pepper"
+        ],
+        "time": "12 minutes",
+        "difficulty": "Easy",
+        "calories": 90,
+        "instructions": [
+            "Gather all the necessary ingredients for Mint Lemon Rasam, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Mint Lemon Rasam and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Mint Lemon Rasam simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Carrot Coconut Upma",
+        "category": "Breakfast",
+        "ingredients": [
+            "rava",
+            "carrot",
+            "coconut"
+        ],
+        "time": "15 minutes",
+        "difficulty": "Easy",
+        "calories": 290,
+        "instructions": [
+            "Gather all the necessary ingredients for Carrot Coconut Upma, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Carrot Coconut Upma and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Carrot Coconut Upma simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Drumstick Kurma",
+        "category": "South Indian",
+        "ingredients": [
+            "drumstick",
+            "coconut paste",
+            "spices"
+        ],
+        "time": "25 minutes",
+        "difficulty": "Medium",
+        "calories": 330,
+        "instructions": [
+            "Gather all the necessary ingredients for Drumstick Kurma, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Drumstick Kurma and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Drumstick Kurma simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    },
+    {
+        "name": "Jeera Mushroom Rice",
+        "category": "Veg",
+        "ingredients": [
+            "rice",
+            "mushroom",
+            "jeera",
+            "ghee"
+        ],
+        "time": "20 minutes",
+        "difficulty": "Easy",
+        "calories": 350,
+        "instructions": [
+            "Gather all the necessary ingredients for Jeera Mushroom Rice, cleaning and preparing them by chopping or soaking as required.",
+            "Heat oil or ghee in a pan and begin by saut\u00e9ing aromatics such as onions, garlic, chilies, or tempering spices depending on the recipe style.",
+            "Add the primary ingredient(s) used in Jeera Mushroom Rice and cook on medium flame until they soften or release their natural flavors.",
+            "Mix in spice powders, salt, and seasoning, stirring thoroughly to ensure an even coating over all ingredients.",
+            "Pour in water, tamarind extract, milk, or gravy base if needed and allow the mixture to cook until it thickens or the ingredients are fully done.",
+            "Lower the flame and let the Jeera Mushroom Rice simmer for enhanced flavor before turning off the heat and serving hot."
+        ]
+    }
+]
